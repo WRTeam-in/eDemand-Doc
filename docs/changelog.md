@@ -12,6 +12,17 @@ See what's new added, changed, fixed, improved, or updated in the latest version
 ---
 
 
+## Version 5.3.0 (26 November, 2026)
+
+- ***Added*** New UI [Admin Panel]
+- ***Improved*** Security improvements and bug fixes [Admin Panel, Apps & Web]
+
+:::important Razorpay Webhook Secret Required
+If you are an existing customer using Razorpay, you need to add the **Razorpay webhook secret** in the Razorpay settings of your admin panel. Use the same secret that is set for your webhook in the Razorpay dashboard. See the **[Razorpay webhook setup guide](./admin-setup/payment-gateway-settings.md#razorpay--webhook-setup)**.
+:::
+
+---
+
 ## Version 5.2.0 (16 October, 2026)
 
 - ***Added*** Country and region import and CRUD support [Admin Panel]
